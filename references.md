@@ -1,1 +1,1 @@
-References available upon request.
+Professional references provided upon request.
